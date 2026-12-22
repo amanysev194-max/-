@@ -1,0 +1,1488 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Мастер на час в Нижнем Новгороде — Вызвать мастера</title>
+
+<meta name="description" content="Мастер на час в Нижнем Новгороде. Сантехника, электрика, сборка мебели, установка полок, карнизов и бытовой ремонт. Звоните: +7 (996) 564-78-91.">
+
+<meta name="keywords" content="мастер на час Нижний Новгород, муж на час Нижний Новгород, бытовой ремонт, сантехник, электрик, сборка мебели, вызов мастера">
+
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#17191d">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --dark: #17191d;
+  --dark2: #22252b;
+  --orange: #ff762e;
+  --orange2: #ff8c4c;
+  --light: #f5f5f3;
+  --white: #ffffff;
+  --text: #282a2e;
+  --muted: #777b83;
+  --radius: 16px;
+  --shadow: 0 10px 35px rgba(0,0,0,.07);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button, input, textarea {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.container {
+  width: min(1200px, calc(100% - 40px));
+  margin: auto;
+}
+
+.topline {
+  background: #101114;
+  color: #bfc1c5;
+  font-size: 12px;
+  padding: 9px 0;
+}
+
+.topline .container {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.header {
+  background: var(--dark);
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.header-inner {
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 800;
+  font-size: 19px;
+  line-height: 1.15;
+}
+
+.logo-icon {
+  width: 43px;
+  height: 43px;
+  border-radius: 12px;
+  background: var(--orange);
+  display: grid;
+  place-items: center;
+  font-size: 23px;
+}
+
+.logo small {
+  display: block;
+  color: #9da0a6;
+  font-size: 10px;
+  font-weight: 500;
+  margin-top: 5px;
+  letter-spacing: 1px;
+}
+
+.nav {
+  display: flex;
+  gap: 25px;
+  font-size: 13px;
+  color: #d3d4d7;
+}
+
+.nav a:hover {
+  color: var(--orange);
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.phone {
+  color: white;
+  font-size: 17px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.btn {
+  border: none;
+  background: var(--orange);
+  color: white;
+  padding: 15px 23px;
+  border-radius: 9px;
+  font-weight: 800;
+  font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: .25s;
+}
+
+.btn:hover {
+  background: var(--orange2);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,.35);
+  color: white;
+}
+
+.btn-outline:hover {
+  background: white;
+  color: var(--dark);
+}
+
+.hero {
+  background: var(--dark);
+  color: white;
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-inner {
+  min-height: 590px;
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  gap: 30px;
+  padding-top: 50px;
+  padding-bottom: 65px;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #ffb18b;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+
+.eyebrow:before {
+  content: "";
+  width: 25px;
+  height: 2px;
+  background: var(--orange);
+}
+
+.hero h1 {
+  font-size: clamp(36px, 5vw, 61px);
+  line-height: 1.12;
+  letter-spacing: -2px;
+  margin-bottom: 25px;
+  max-width: 650px;
+}
+
+.hero h1 span {
+  color: var(--orange);
+}
+
+.hero-description {
+  color: #b7bac1;
+  max-width: 520px;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin-bottom: 40px;
+}
+
+.hero-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.hero-point {
+  font-size: 12px;
+  color: #c5c6ca;
+}
+
+.hero-point strong {
+  color: white;
+  display: block;
+  font-size: 14px;
+}
+
+.hero-image {
+  position: relative;
+  min-height: 430px;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.hero-image:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  background: linear-gradient(0deg, rgba(0,0,0,.3), transparent 60%);
+  pointer-events: none;
+}
+
+.hero-label {
+  position: absolute;
+  z-index: 2;
+  bottom: 25px;
+  left: 25px;
+  background: white;
+  color: var(--dark);
+  padding: 15px 20px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.hero-label span {
+  display: block;
+  color: var(--orange);
+  font-size: 10px;
+  margin-top: 3px;
+}
+
+.section {
+  padding: 90px 0;
+}
+
+.section-light {
+  background: var(--light);
+}
+
+.section-dark {
+  background: var(--dark);
+  color: white;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-heading .eyebrow {
+  margin-bottom: 12px;
+}
+
+.section-heading h2 {
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1.2;
+  letter-spacing: -1px;
+  margin-bottom: 12px;
+}
+
+.section-heading p {
+  color: var(--muted);
+  max-width: 650px;
+  margin: auto;
+  font-size: 14px;
+}
+
+.section-dark .section-heading p {
+  color: #aeb1b8;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.service-card {
+  background: white;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: .3s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+.service-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  display: block;
+}
+
+.service-body {
+  padding: 23px;
+}
+
+.service-body h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.service-body p {
+  font-size: 13px;
+  color: var(--muted);
+  min-height: 60px;
+}
+
+.service-bottom {
+  border-top: 1px solid #eee;
+  margin-top: 18px;
+  padding-top: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.service-bottom span {
+  color: var(--orange);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.service-bottom a {
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.service-bottom a:hover {
+  color: var(--orange);
+}
+
+.catalog {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 13px;
+  max-width: 950px;
+  margin: auto;
+}
+
+.catalog-item {
+  background: white;
+  color: var(--text);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e8e8e8;
+}
+
+.catalog-title {
+  padding: 19px 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.catalog-title:hover {
+  color: var(--orange);
+}
+
+.catalog-title span:last-child {
+  font-size: 21px;
+  color: var(--orange);
+  transition: .2s;
+}
+
+.catalog-item.active .catalog-title span:last-child {
+  transform: rotate(45deg);
+}
+
+.catalog-content {
+  display: none;
+  padding: 0 22px 20px;
+  color: #777b83;
+  font-size: 13px;
+}
+
+.catalog-item.active .catalog-content {
+  display: block;
+}
+
+.catalog-content ul {
+  padding-left: 18px;
+}
+
+.catalog-content li {
+  padding: 5px 0;
+}
+
+.advantages-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.advantage {
+  background: #24272d;
+  border: 1px solid #34373e;
+  border-radius: 15px;
+  padding: 25px;
+}
+
+.advantage-icon {
+  width: 49px;
+  height: 49px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: rgba(255,118,46,.13);
+  color: var(--orange);
+  font-size: 24px;
+  margin-bottom: 18px;
+}
+
+.advantage h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.advantage p {
+  font-size: 12px;
+  color: #aeb1b8;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.step {
+  padding: 25px;
+  border-radius: 15px;
+  background: white;
+  box-shadow: var(--shadow);
+}
+
+.step-number {
+  color: var(--orange);
+  font-size: 35px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.step h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.step p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.price-note {
+  max-width: 800px;
+  margin: auto;
+  background: white;
+  padding: 35px;
+  border-radius: 17px;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.price-note h3 {
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.price-note p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.faq {
+  max-width: 850px;
+  margin: auto;
+}
+
+.faq-item {
+  background: white;
+  border: 1px solid #ececec;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.faq-question {
+  padding: 20px 22px;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  cursor: pointer;
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.faq-question span {
+  color: var(--orange);
+  font-size: 20px;
+}
+
+.faq-answer {
+  display: none;
+  padding: 0 22px 20px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.faq-item.active .faq-answer {
+  display: block;
+}
+
+.contact-section {
+  background: var(--dark);
+  color: white;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.contact-text h2 {
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.contact-text p {
+  color: #aeb1b8;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+
+.contact-phone {
+  display: inline-block;
+  color: var(--orange);
+  font-size: 29px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.contact-form {
+  background: white;
+  color: var(--text);
+  padding: 32px;
+  border-radius: 18px;
+}
+
+.contact-form h3 {
+  font-size: 23px;
+  margin-bottom: 7px;
+}
+
+.contact-form > p {
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 13px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  border: 1px solid #e5e5e5;
+  border-radius: 9px;
+  padding: 15px;
+  font-size: 13px;
+  outline: none;
+  background: #fafafa;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--orange);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 95px;
+}
+
+.contact-form .btn {
+  width: 100%;
+}
+
+.consent {
+  font-size: 10px;
+  color: #888;
+  margin-top: 13px;
+}
+
+.footer {
+  background: #101114;
+  color: white;
+  padding: 35px 0;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer p {
+  color: #999ca3;
+  font-size: 11px;
+}
+
+.footer a {
+  color: white;
+  font-weight: 800;
+}
+
+.mobile-call {
+  display: none;
+}
+
+@media(max-width: 950px) {
+  .nav {
+    display: none;
+  }
+
+  .hero-inner {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .advantages-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .steps-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 650px) {
+  .container {
+    width: min(100% - 30px, 1200px);
+  }
+
+  .topline .container {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .topline span:last-child {
+    display: none;
+  }
+
+  .header-inner {
+    min-height: 70px;
+  }
+
+  .logo {
+    font-size: 15px;
+  }
+
+  .logo-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .header-right .phone {
+    display: none;
+  }
+
+  .header-right .btn {
+    padding: 12px;
+    font-size: 11px;
+  }
+
+  .hero-inner {
+    grid-template-columns: 1fr;
+    padding-top: 55px;
+    gap: 30px;
+  }
+
+  .hero h1 {
+    font-size: 39px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .hero-image {
+    min-height: 290px;
+  }
+
+  .hero-image img {
+    height: 290px;
+  }
+
+  .hero-points {
+    gap: 15px;
+  }
+
+  .section {
+    padding: 65px 0;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .catalog {
+    grid-template-columns: 1fr;
+  }
+
+  .advantages-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .advantage {
+    padding: 17px;
+  }
+
+  .advantage h3 {
+    font-size: 13px;
+  }
+
+  .steps-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .step {
+    padding: 18px;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .contact-form {
+    padding: 22px;
+  }
+
+  .contact-phone {
+    font-size: 24px;
+  }
+
+  .mobile-call {
+    display: block;
+    position: fixed;
+    bottom: 12px;
+    left: 12px;
+    right: 12px;
+    z-index: 150;
+  }
+
+  .mobile-call a {
+    display: block;
+    text-align: center;
+    background: var(--orange);
+    color: white;
+    padding: 16px;
+    border-radius: 12px;
+    font-weight: 800;
+    box-shadow: 0 5px 20px rgba(0,0,0,.25);
+  }
+
+  body {
+    padding-bottom: 65px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Мастер на час — Нижний Новгород",
+  "telephone": "+79965647891",
+  "areaServed": {
+    "@type": "City",
+    "name": "Нижний Новгород"
+  },
+  "description": "Услуги мастера на час, сантехника, электрика, сборка мебели и бытовой ремонт в Нижнем Новгороде."
+}
+</script>
+</head>
+
+<body>
+
+<div class="topline">
+  <div class="container">
+    <span>📍 Нижний Новгород</span>
+    <span>Бытовой ремонт и услуги мастера</span>
+  </div>
+</div>
+
+<header class="header">
+  <div class="container header-inner">
+
+    <a href="#" class="logo">
+      <div class="logo-icon">🔧</div>
+      <div>
+        МАСТЕР НА ЧАС
+        <small>НИЖНИЙ НОВГОРОД</small>
+      </div>
+    </a>
+
+    <nav class="nav">
+      <a href="#services">Услуги</a>
+      <a href="#catalog">Каталог</a>
+      <a href="#advantages">Преимущества</a>
+      <a href="#prices">Цены</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <div class="header-right">
+      <a class="phone" href="tel:+79965647891">
+        +7 (996) 564-78-91
+      </a>
+      <a class="btn" href="tel:+79965647891">Позвонить</a>
+    </div>
+
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="container hero-inner">
+
+    <div class="hero-content">
+      <div class="eyebrow">Услуги мастера в Нижнем Новгороде</div>
+
+      <h1>
+        Мастер на час
+        <span>для вашего дома</span>
+      </h1>
+
+      <p class="hero-description">
+        Сантехнические работы, электрика, сборка мебели,
+        установка оборудования и решение бытовых задач.
+        Один мастер — множество полезных услуг.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn" href="#contacts">Вызвать мастера</a>
+        <a class="btn btn-outline" href="tel:+79965647891">
+          Позвонить сейчас
+        </a>
+      </div>
+
+      <div class="hero-points">
+        <div class="hero-point">
+          <strong>Разные задачи</strong>
+          Один мастер
+        </div>
+        <div class="hero-point">
+          <strong>По договорённости</strong>
+          Удобное время
+        </div>
+        <div class="hero-point">
+          <strong>Нижний Новгород</strong>
+          Работа по городу
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img
+        src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?auto=format&fit=crop&w=1100&q=85"
+        alt="Мастер выполняет ремонтные работы"
+      >
+      <div class="hero-label">
+        Ремонт и бытовые работы
+        <span>Профессиональный подход к задачам</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">Наши услуги</div>
+      <h2>Чем поможет мастер?</h2>
+      <p>
+        Выполняем различные работы по дому и квартире.
+        Выберите нужную услугу и свяжитесь с нами.
+      </p>
+    </div>
+
+    <div class="services-grid">
+
+      <article class="service-card">
+        <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=800&q=80" alt="Сантехнические работы">
+        <div class="service-body">
+          <h3>Сантехнические работы</h3>
+          <p>Установка смесителей, замена сифонов, подключение сантехники и устранение бытовых неисправностей.</p>
+          <div class="service-bottom">
+            <span>Стоимость по запросу</span>
+            <a href="#contacts">Заказать →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=800&q=80" alt="Электромонтажные работы">
+        <div class="service-body">
+          <h3>Электрика</h3>
+          <p>Замена розеток и выключателей, установка светильников и решение несложных электротехнических задач.</p>
+          <div class="service-bottom">
+            <span>Стоимость по запросу</span>
+            <a href="#contacts">Заказать →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80" alt="Сборка мебели">
+        <div class="service-body">
+          <h3>Сборка мебели</h3>
+          <p>Сборка шкафов, кроватей, комодов, столов и другой корпусной мебели.</p>
+          <div class="service-bottom">
+            <span>Стоимость по запросу</span>
+            <a href="#contacts">Заказать →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="Установка полок и карнизов">
+        <div class="service-body">
+          <h3>Установка полок и карнизов</h3>
+          <p>Монтаж настенных полок, карнизов, зеркал, картин и других элементов интерьера.</p>
+          <div class="service-bottom">
+            <span>Стоимость по запросу</span>
+            <a href="#contacts">Заказать →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="Ремонт дверей">
+        <div class="service-body">
+          <h3>Ремонт дверей</h3>
+          <p>Регулировка дверей, замена ручек, установка фурнитуры и устранение мелких неисправностей.</p>
+          <div class="service-bottom">
+            <span>Стоимость по запросу</span>
+            <a href="#contacts">Заказать →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80" alt="Бытовой ремонт">
+        <div class="service-body">
+          <h3>Мелкий бытовой ремонт</h3>
+          <p>Устранение различных бытовых неисправностей, мелкий монтаж и другие домашние работы.</p>
+          <div class="service-bottom">
+            <span>Стоимость по запросу</span>
+            <a href="#contacts">Заказать →</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="section section-light" id="catalog">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">Полный перечень</div>
+      <h2>Каталог услуг мастера</h2>
+      <p>Откройте интересующую категорию, чтобы посмотреть перечень работ.</p>
+    </div>
+
+    <div class="catalog">
+
+      <div class="catalog-item">
+        <div class="catalog-title">
+          <span>🔧 Сантехника</span><span>+</span>
+        </div>
+        <div class="catalog-content">
+          <ul>
+            <li>Установка и замена смесителей</li>
+            <li>Замена сифонов</li>
+            <li>Установка раковин</li>
+            <li>Подключение стиральных машин</li>
+            <li>Установка унитазов</li>
+            <li>Замена душевого оборудования</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="catalog-item">
+        <div class="catalog-title">
+          <span>⚡ Электрика</span><span>+</span>
+        </div>
+        <div class="catalog-content">
+          <ul>
+            <li>Установка розеток</li>
+            <li>Замена выключателей</li>
+            <li>Монтаж светильников</li>
+            <li>Установка люстр</li>
+            <li>Замена электрической фурнитуры</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="catalog-item">
+        <div class="catalog-title">
+          <span>🪑 Сборка мебели</span><span>+</span>
+        </div>
+        <div class="catalog-content">
+          <ul>
+            <li>Сборка шкафов</li>
+            <li>Сборка кроватей</li>
+            <li>Сборка комодов</li>
+            <li>Сборка столов</li>
+            <li>Разборка мебели</li>
+            <li>Регулировка дверец и фурнитуры</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="catalog-item">
+        <div class="catalog-title">
+          <span>🛠 Монтаж и установка</span><span>+</span>
+        </div>
+        <div class="catalog-content">
+          <ul>
+            <li>Установка карнизов</li>
+            <li>Монтаж полок</li>
+            <li>Навеска зеркал</li>
+            <li>Навеска картин</li>
+            <li>Установка телевизоров на кронштейн</li>
+            <li>Монтаж различных креплений</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="catalog-item">
+        <div class="catalog-title">
+          <span>🚪 Двери и фурнитура</span><span>+</span>
+        </div>
+        <div class="catalog-content">
+          <ul>
+            <li>Замена дверных ручек</li>
+            <li>Регулировка дверей</li>
+            <li>Установка петель</li>
+            <li>Замена замков</li>
+            <li>Устранение перекосов</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="catalog-item">
+        <div class="catalog-title">
+          <span>🏠 Другие бытовые работы</span><span>+</span>
+        </div>
+        <div class="catalog-content">
+          <ul>
+            <li>Мелкий ремонт по дому</li>
+            <li>Установка бытовой техники</li>
+            <li>Замена различных элементов</li>
+            <li>Мелкие монтажные работы</li>
+            <li>Другие задачи по согласованию</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" id="advantages">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">Почему обращаются к нам</div>
+      <h2>Удобно. Понятно. По делу.</h2>
+      <p>Организуем выполнение бытовых работ с учётом задачи и пожеланий заказчика.</p>
+    </div>
+
+    <div class="advantages-grid">
+
+      <div class="advantage">
+        <div class="advantage-icon">✓</div>
+        <h3>Разные виды работ</h3>
+        <p>Можно согласовать несколько бытовых задач за один вызов.</p>
+      </div>
+
+      <div class="advantage">
+        <div class="advantage-icon">₽</div>
+        <h3>Согласование цены</h3>
+        <p>Обсуждаем стоимость работ до начала выполнения.</p>
+      </div>
+
+      <div class="advantage">
+        <div class="advantage-icon">⌚</div>
+        <h3>Удобное время</h3>
+        <p>Время приезда мастера согласовывается с заказчиком.</p>
+      </div>
+
+      <div class="advantage">
+        <div class="advantage-icon">⌂</div>
+        <h3>Работа по городу</h3>
+        <p>Принимаем заявки от жителей Нижнего Новгорода.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section section-light" id="prices">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">Стоимость услуг</div>
+      <h2>Сколько стоит работа мастера?</h2>
+      <p>Стоимость зависит от вида работы, объёма и сложности задачи.</p>
+    </div>
+
+    <div class="price-note">
+      <h3>Рассчитаем стоимость вашей задачи</h3>
+      <p>
+        Расскажите, что необходимо сделать. При необходимости
+        можно отправить фотографию работы для предварительной оценки.
+        Точная стоимость согласовывается до начала работ.
+      </p>
+      <a href="tel:+79965647891" class="btn">
+        Узнать стоимость по телефону
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">Порядок работы</div>
+      <h2>Как вызвать мастера?</h2>
+    </div>
+
+    <div class="steps-grid">
+
+      <div class="step">
+        <div class="step-number">01</div>
+        <h3>Оставляете заявку</h3>
+        <p>Звоните или отправляете заявку через сайт.</p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">02</div>
+        <h3>Обсуждаем задачу</h3>
+        <p>Уточняем необходимые работы и детали заказа.</p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">03</div>
+        <h3>Согласовываем цену</h3>
+        <p>Обсуждаем стоимость и удобное время приезда.</p>
+      </div>
+
+      <div class="step">
+        <div class="step-number">04</div>
+        <h3>Выполняем работу</h3>
+        <p>Мастер выполняет согласованные работы.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section section-light">
+  <div class="container">
+
+    <div class="section-heading">
+      <div class="eyebrow">Вопросы и ответы</div>
+      <h2>Часто задаваемые вопросы</h2>
+    </div>
+
+    <div class="faq">
+
+      <div class="faq-item">
+        <div class="faq-question">
+          Вы работаете по всему Нижнему Новгороду?
+          <span>+</span>
+        </div>
+        <div class="faq-answer">
+          Принимаем заявки по Нижнему Новгороду. Возможность
+          выполнения работ по конкретному адресу уточняйте по телефону.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          Сколько стоит вызов мастера?
+          <span>+</span>
+        </div>
+        <div class="faq-answer">
+          Стоимость зависит от задачи и объёма работ.
+          Условия выезда и цену необходимо согласовать заранее.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          Можно заказать несколько услуг одновременно?
+          <span>+</span>
+        </div>
+        <div class="faq-answer">
+          Да, можно обсудить несколько задач за один визит.
+          Перечень работ и их стоимость согласовываются заранее.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          Как быстро можно вызвать мастера?
+          <span>+</span>
+        </div>
+        <div class="faq-answer">
+          Позвоните по указанному номеру. Возможное время
+          приезда согласуем индивидуально.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          Можно отправить фотографию неисправности?
+          <span>+</span>
+        </div>
+        <div class="faq-answer">
+          Да. Фотография поможет предварительно оценить задачу
+          и обсудить необходимые материалы.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section contact-section" id="contacts">
+  <div class="container contact-grid">
+
+    <div class="contact-text">
+      <div class="eyebrow">Свяжитесь с нами</div>
+
+      <h2>Нужен мастер на час?</h2>
+
+      <p>
+        Опишите задачу, и мы обсудим возможные варианты
+        выполнения работ и стоимость.
+      </p>
+
+      <a class="contact-phone" href="tel:+79965647891">
+        +7 (996) 564-78-91
+      </a>
+
+      <p>Нижний Новгород</p>
+
+      <a class="btn" href="tel:+79965647891">
+        Позвонить мастеру
+      </a>
+    </div>
+
+    <form class="contact-form" id="requestForm">
+      <h3>Оставить заявку</h3>
+      <p>Заполните форму — подготовим сообщение для связи с мастером.</p>
+
+      <div class="form-group">
+        <input
+          type="text"
+          id="clientName"
+          placeholder="Ваше имя"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <input
+          type="tel"
+          id="clientPhone"
+          placeholder="Ваш номер телефона"
+          required
+        >
+      </div>
+
+      <div class="form-group">
+        <textarea
+          id="clientTask"
+          placeholder="Какая работа требуется?"
+          required
+        ></textarea>
+      </div>
+
+      <button type="submit" class="btn">
+        Отправить заявку
+      </button>
+
+      <div class="consent">
+        Нажимая кнопку, вы соглашаетесь на обработку
+        предоставленных данных для связи по заявке.
+      </div>
+    </form>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+
+    <div class="logo">
+      <div class="logo-icon">🔧</div>
+      <div>
+        МАСТЕР НА ЧАС
+        <small>НИЖНИЙ НОВГОРОД</small>
+      </div>
+    </div>
+
+    <p>
+      © <span id="year"></span> Мастер на час. Нижний Новгород.
+    </p>
+
+    <a href="tel:+79965647891">
+      +7 (996) 564-78-91
+    </a>
+
+  </div>
+</footer>
+
+<div class="mobile-call">
+  <a href="tel:+79965647891">
+    ☎ ВЫЗВАТЬ МАСТЕРА
+  </a>
+</div>
+
+<script>
+document.querySelectorAll('.catalog-title').forEach(title => {
+  title.addEventListener('click', () => {
+    title.parentElement.classList.toggle('active');
+  });
+});
+
+document.querySelectorAll('.faq-question').forEach(question => {
+  question.addEventListener('click', () => {
+    question.parentElement.classList.toggle('active');
+  });
+});
+
+document.getElementById('year').textContent =
+  new Date().getFullYear();
+
+document.getElementById('requestForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById('clientName').value.trim();
+  const phone = document.getElementById('clientPhone').value.trim();
+  const task = document.getElementById('clientTask').value.trim();
+
+  if (!name || !phone || !task) {
+    alert('Заполните все поля формы.');
+    return;
+  }
+
+  const message =
+    'Здравствуйте! Новая заявка с сайта «Мастер на час».\n\n' +
+    'Имя: ' + name + '\n' +
+    'Телефон: ' + phone + '\n' +
+    'Необходимая работа: ' + task;
+
+  const whatsappUrl =
+    'https://wa.me/79965647891?text=' + encodeURIComponent(message);
+
+  window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+});
+</script>
+
+</body>
+</html>
